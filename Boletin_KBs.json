@@ -4,39 +4,41 @@
       "OSKeyword": "2025",
       "ProductName": "Windows Server 2025",
       "KBs": [
-        { "Number": "KB5126646", "Type": "SecurityUpdate" },
-        { "Number": "KB5127690", "Type": "DotNetUpdate" }
+        { "Number": "KB5143580", "Type": "SecurityUpdate" },
+        { "Number": "KB5137282", "Type": "DotNetUpdate", "DotNetVersions": ["3.5", "4.8.1"] }
       ]
     },
     {
       "OSKeyword": "2022",
       "ProductName": "Windows Server 2022",
       "KBs": [
-        { "Number": "KB5126655", "Type": "SecurityUpdate" },
-        { "Number": "KB5128928", "Type": "DotNetUpdate" }
+        { "Number": "KB5143584", "Type": "SecurityUpdate" },
+        { "Number": "KB5137287", "Type": "DotNetUpdate", "DotNetVersions": ["3.5", "4.8"] },
+        { "Number": "KB5137284", "Type": "DotNetUpdate", "DotNetVersions": ["3.5", "4.8.1"] }
       ]
     },
     {
       "OSKeyword": "2019",
       "ProductName": "Windows Server 2019",
       "KBs": [
-        { "Number": "KB5126651", "Type": "SecurityUpdate" },
-        { "Number": "KB5128923", "Type": "DotNetUpdate" }
+        { "Number": "KB5143582", "Type": "SecurityUpdate" },
+        { "Number": "KB5137290", "Type": "DotNetUpdate", "DotNetVersions": ["3.5", "4.7.2"] },
+        { "Number": "KB5137289", "Type": "DotNetUpdate", "DotNetVersions": ["3.5", "4.8"] }
       ]
     },
     {
       "OSKeyword": "2016",
       "ProductName": "Windows Server 2016",
       "KBs": [
-        { "Number": "KB5126649", "Type": "ServicingStack" },
-        { "Number": "KB5126868", "Type": "SecurityUpdate" },
-        { "Number": "KB5127684", "Type": "DotNetUpdate" }
+        { "Number": "KB5134638", "Type": "ServicingStack" },
+        { "Number": "KB5143581", "Type": "SecurityUpdate" },
+        { "Number": "KB5137295", "Type": "DotNetUpdate", "DotNetVersions": ["4.8"] }
       ]
     }
   ],
-  "BulletinMonth": "Octubre",
+  "BulletinMonth": "Diciembre",
   "BulletinYear": 2026,
-  "ExpiryDay": 30,
-  "ExpiryMonth": 11,
-  "ExpiryYear": 2026
+  "ExpiryDay": 31,
+  "ExpiryMonth": 1,
+  "ExpiryYear": 2027
 }
